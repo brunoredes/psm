@@ -1,0 +1,4 @@
+[
+  { "id": "a1", "name": "Trail shoe", "price": "$120", "photo": { "src": "http://localhost:4100/img/shoe.svg", "alt": "Trail shoe, side view" }, "badge": "New", "buy": { "label": "Buy Trail shoe", "sku": "a1" } },
+  { "id": "b2", "name": "Road shoe", "price": "$95", "photo": { "src": "http://localhost:4100/img/shoe.svg", "alt": "Road shoe, side view" }, "badge": null, "buy": { "label": "Buy Road shoe", "sku": "b2" } }
+]
