@@ -1,0 +1,1017 @@
+{
+ "components": {
+  "9:1": {
+   "key": "k1",
+   "name": "Variant=primary",
+   "description": "",
+   "componentSetId": "9:0",
+   "documentationLinks": [],
+   "remote": true
+  }
+ },
+ "componentSets": {
+  "9:0": {
+   "key": "k0",
+   "name": "Buy Button",
+   "description": "",
+   "documentationLinks": [],
+   "remote": true
+  }
+ },
+ "document": {
+  "id": "1:29",
+  "name": "section",
+  "scrollBehavior": "SCROLLS",
+  "blendMode": "PASS_THROUGH",
+  "absoluteBoundingBox": {
+   "x": 0,
+   "y": 0,
+   "width": 100,
+   "height": 20
+  },
+  "absoluteRenderBounds": null,
+  "effects": [],
+  "type": "FRAME",
+  "clipsContent": false,
+  "fills": [],
+  "strokes": [],
+  "layoutMode": "VERTICAL",
+  "itemSpacing": 12,
+  "children": [
+   {
+    "id": "1:3",
+    "name": "header",
+    "scrollBehavior": "SCROLLS",
+    "blendMode": "PASS_THROUGH",
+    "absoluteBoundingBox": {
+     "x": 0,
+     "y": 0,
+     "width": 100,
+     "height": 20
+    },
+    "absoluteRenderBounds": null,
+    "effects": [],
+    "type": "FRAME",
+    "clipsContent": false,
+    "fills": [],
+    "strokes": [],
+    "layoutMode": "HORIZONTAL",
+    "itemSpacing": 12,
+    "children": [
+     {
+      "id": "1:1",
+      "name": "logo",
+      "scrollBehavior": "SCROLLS",
+      "blendMode": "PASS_THROUGH",
+      "absoluteBoundingBox": {
+       "x": 0,
+       "y": 0,
+       "width": 24,
+       "height": 24
+      },
+      "absoluteRenderBounds": null,
+      "effects": [],
+      "type": "VECTOR",
+      "fills": [],
+      "strokes": []
+     },
+     {
+      "id": "1:2",
+      "name": "h1 {title}",
+      "scrollBehavior": "SCROLLS",
+      "blendMode": "PASS_THROUGH",
+      "absoluteBoundingBox": {
+       "x": 0,
+       "y": 0,
+       "width": 100,
+       "height": 20
+      },
+      "absoluteRenderBounds": null,
+      "effects": [],
+      "type": "TEXT",
+      "characters": "Sample title",
+      "fills": [
+       {
+        "type": "SOLID",
+        "blendMode": "NORMAL",
+        "color": {
+         "r": 0.1,
+         "g": 0.1,
+         "b": 0.15,
+         "a": 1
+        }
+       }
+      ],
+      "strokes": [],
+      "style": {
+       "fontFamily": "Inter",
+       "fontSize": 32,
+       "fontWeight": 700,
+       "lineHeightPx": 44.8
+      },
+      "characterStyleOverrides": [],
+      "styleOverrideTable": {},
+      "lineTypes": [
+       "NONE"
+      ],
+      "lineIndentations": [
+       0
+      ]
+     }
+    ]
+   },
+   {
+    "id": "1:22",
+    "name": "ul {products}",
+    "scrollBehavior": "SCROLLS",
+    "blendMode": "PASS_THROUGH",
+    "absoluteBoundingBox": {
+     "x": 0,
+     "y": 0,
+     "width": 100,
+     "height": 20
+    },
+    "absoluteRenderBounds": null,
+    "effects": [],
+    "type": "FRAME",
+    "clipsContent": false,
+    "fills": [],
+    "strokes": [],
+    "layoutMode": "HORIZONTAL",
+    "itemSpacing": 12,
+    "children": [
+     {
+      "id": "1:9",
+      "name": "li",
+      "scrollBehavior": "SCROLLS",
+      "blendMode": "PASS_THROUGH",
+      "absoluteBoundingBox": {
+       "x": 0,
+       "y": 0,
+       "width": 100,
+       "height": 20
+      },
+      "absoluteRenderBounds": null,
+      "effects": [],
+      "type": "FRAME",
+      "clipsContent": false,
+      "fills": [
+       {
+        "type": "SOLID",
+        "blendMode": "NORMAL",
+        "color": {
+         "r": 1,
+         "g": 1,
+         "b": 1,
+         "a": 1
+        }
+       }
+      ],
+      "strokes": [],
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 12,
+      "children": [
+       {
+        "id": "1:4",
+        "name": "{photo}",
+        "scrollBehavior": "SCROLLS",
+        "blendMode": "PASS_THROUGH",
+        "absoluteBoundingBox": {
+         "x": 0,
+         "y": 0,
+         "width": 200,
+         "height": 120
+        },
+        "absoluteRenderBounds": null,
+        "effects": [],
+        "type": "RECTANGLE",
+        "strokes": [],
+        "cornerRadius": 8,
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED",
+        "fills": [
+         {
+          "type": "IMAGE",
+          "blendMode": "NORMAL",
+          "scaleMode": "FILL",
+          "imageRef": "sample-ref"
+         }
+        ]
+       },
+       {
+        "id": "1:5",
+        "name": "h2 {name}",
+        "scrollBehavior": "SCROLLS",
+        "blendMode": "PASS_THROUGH",
+        "absoluteBoundingBox": {
+         "x": 0,
+         "y": 0,
+         "width": 100,
+         "height": 20
+        },
+        "absoluteRenderBounds": null,
+        "effects": [],
+        "type": "TEXT",
+        "characters": "Sample A",
+        "fills": [
+         {
+          "type": "SOLID",
+          "blendMode": "NORMAL",
+          "color": {
+           "r": 0.1,
+           "g": 0.1,
+           "b": 0.15,
+           "a": 1
+          }
+         }
+        ],
+        "strokes": [],
+        "style": {
+         "fontFamily": "Inter",
+         "fontSize": 18,
+         "fontWeight": 600,
+         "lineHeightPx": 25.2
+        },
+        "characterStyleOverrides": [],
+        "styleOverrideTable": {},
+        "lineTypes": [
+         "NONE"
+        ],
+        "lineIndentations": [
+         0
+        ]
+       },
+       {
+        "id": "1:6",
+        "name": "{price}",
+        "scrollBehavior": "SCROLLS",
+        "blendMode": "PASS_THROUGH",
+        "absoluteBoundingBox": {
+         "x": 0,
+         "y": 0,
+         "width": 100,
+         "height": 20
+        },
+        "absoluteRenderBounds": null,
+        "effects": [],
+        "type": "TEXT",
+        "characters": "$49",
+        "fills": [
+         {
+          "type": "SOLID",
+          "blendMode": "NORMAL",
+          "color": {
+           "r": 0.1,
+           "g": 0.1,
+           "b": 0.15,
+           "a": 1
+          }
+         }
+        ],
+        "strokes": [],
+        "style": {
+         "fontFamily": "Inter",
+         "fontSize": 16,
+         "fontWeight": 400,
+         "lineHeightPx": 22.4
+        },
+        "characterStyleOverrides": [],
+        "styleOverrideTable": {},
+        "lineTypes": [
+         "NONE"
+        ],
+        "lineIndentations": [
+         0
+        ]
+       },
+       {
+        "id": "1:7",
+        "name": "{badge}",
+        "scrollBehavior": "SCROLLS",
+        "blendMode": "PASS_THROUGH",
+        "absoluteBoundingBox": {
+         "x": 0,
+         "y": 0,
+         "width": 100,
+         "height": 20
+        },
+        "absoluteRenderBounds": null,
+        "effects": [],
+        "type": "TEXT",
+        "characters": "New",
+        "fills": [
+         {
+          "type": "SOLID",
+          "blendMode": "NORMAL",
+          "color": {
+           "r": 0.1,
+           "g": 0.1,
+           "b": 0.15,
+           "a": 1
+          }
+         }
+        ],
+        "strokes": [],
+        "style": {
+         "fontFamily": "Inter",
+         "fontSize": 16,
+         "fontWeight": 400,
+         "lineHeightPx": 22.4
+        },
+        "characterStyleOverrides": [],
+        "styleOverrideTable": {},
+        "lineTypes": [
+         "NONE"
+        ],
+        "lineIndentations": [
+         0
+        ]
+       },
+       {
+        "id": "1:8",
+        "name": "{buy}",
+        "scrollBehavior": "SCROLLS",
+        "blendMode": "PASS_THROUGH",
+        "absoluteBoundingBox": {
+         "x": 0,
+         "y": 0,
+         "width": 100,
+         "height": 20
+        },
+        "absoluteRenderBounds": null,
+        "effects": [],
+        "type": "INSTANCE",
+        "componentId": "9:1",
+        "clipsContent": false,
+        "fills": [],
+        "strokes": [],
+        "overrides": [],
+        "children": [],
+        "componentProperties": {
+         "Label#9:2": {
+          "type": "TEXT",
+          "value": "Buy"
+         },
+         "Variant": {
+          "type": "VARIANT",
+          "value": "primary"
+         }
+        }
+       }
+      ],
+      "cornerRadius": 12,
+      "paddingTop": 16,
+      "paddingRight": 16,
+      "paddingBottom": 16,
+      "paddingLeft": 16
+     },
+     {
+      "id": "1:15",
+      "name": "li",
+      "scrollBehavior": "SCROLLS",
+      "blendMode": "PASS_THROUGH",
+      "absoluteBoundingBox": {
+       "x": 0,
+       "y": 0,
+       "width": 100,
+       "height": 20
+      },
+      "absoluteRenderBounds": null,
+      "effects": [],
+      "type": "FRAME",
+      "clipsContent": false,
+      "fills": [
+       {
+        "type": "SOLID",
+        "blendMode": "NORMAL",
+        "color": {
+         "r": 1,
+         "g": 1,
+         "b": 1,
+         "a": 1
+        }
+       }
+      ],
+      "strokes": [],
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 12,
+      "children": [
+       {
+        "id": "1:10",
+        "name": "{photo}",
+        "scrollBehavior": "SCROLLS",
+        "blendMode": "PASS_THROUGH",
+        "absoluteBoundingBox": {
+         "x": 0,
+         "y": 0,
+         "width": 200,
+         "height": 120
+        },
+        "absoluteRenderBounds": null,
+        "effects": [],
+        "type": "RECTANGLE",
+        "strokes": [],
+        "cornerRadius": 8,
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED",
+        "fills": [
+         {
+          "type": "IMAGE",
+          "blendMode": "NORMAL",
+          "scaleMode": "FILL",
+          "imageRef": "sample-ref"
+         }
+        ]
+       },
+       {
+        "id": "1:11",
+        "name": "h2 {name}",
+        "scrollBehavior": "SCROLLS",
+        "blendMode": "PASS_THROUGH",
+        "absoluteBoundingBox": {
+         "x": 0,
+         "y": 0,
+         "width": 100,
+         "height": 20
+        },
+        "absoluteRenderBounds": null,
+        "effects": [],
+        "type": "TEXT",
+        "characters": "Sample B",
+        "fills": [
+         {
+          "type": "SOLID",
+          "blendMode": "NORMAL",
+          "color": {
+           "r": 0.1,
+           "g": 0.1,
+           "b": 0.15,
+           "a": 1
+          }
+         }
+        ],
+        "strokes": [],
+        "style": {
+         "fontFamily": "Inter",
+         "fontSize": 18,
+         "fontWeight": 600,
+         "lineHeightPx": 25.2
+        },
+        "characterStyleOverrides": [],
+        "styleOverrideTable": {},
+        "lineTypes": [
+         "NONE"
+        ],
+        "lineIndentations": [
+         0
+        ]
+       },
+       {
+        "id": "1:12",
+        "name": "{price}",
+        "scrollBehavior": "SCROLLS",
+        "blendMode": "PASS_THROUGH",
+        "absoluteBoundingBox": {
+         "x": 0,
+         "y": 0,
+         "width": 100,
+         "height": 20
+        },
+        "absoluteRenderBounds": null,
+        "effects": [],
+        "type": "TEXT",
+        "characters": "$49",
+        "fills": [
+         {
+          "type": "SOLID",
+          "blendMode": "NORMAL",
+          "color": {
+           "r": 0.1,
+           "g": 0.1,
+           "b": 0.15,
+           "a": 1
+          }
+         }
+        ],
+        "strokes": [],
+        "style": {
+         "fontFamily": "Inter",
+         "fontSize": 16,
+         "fontWeight": 400,
+         "lineHeightPx": 22.4
+        },
+        "characterStyleOverrides": [],
+        "styleOverrideTable": {},
+        "lineTypes": [
+         "NONE"
+        ],
+        "lineIndentations": [
+         0
+        ]
+       },
+       {
+        "id": "1:13",
+        "name": "{badge}",
+        "scrollBehavior": "SCROLLS",
+        "blendMode": "PASS_THROUGH",
+        "absoluteBoundingBox": {
+         "x": 0,
+         "y": 0,
+         "width": 100,
+         "height": 20
+        },
+        "absoluteRenderBounds": null,
+        "effects": [],
+        "type": "TEXT",
+        "characters": "New",
+        "fills": [
+         {
+          "type": "SOLID",
+          "blendMode": "NORMAL",
+          "color": {
+           "r": 0.1,
+           "g": 0.1,
+           "b": 0.15,
+           "a": 1
+          }
+         }
+        ],
+        "strokes": [],
+        "style": {
+         "fontFamily": "Inter",
+         "fontSize": 16,
+         "fontWeight": 400,
+         "lineHeightPx": 22.4
+        },
+        "characterStyleOverrides": [],
+        "styleOverrideTable": {},
+        "lineTypes": [
+         "NONE"
+        ],
+        "lineIndentations": [
+         0
+        ]
+       },
+       {
+        "id": "1:14",
+        "name": "{buy}",
+        "scrollBehavior": "SCROLLS",
+        "blendMode": "PASS_THROUGH",
+        "absoluteBoundingBox": {
+         "x": 0,
+         "y": 0,
+         "width": 100,
+         "height": 20
+        },
+        "absoluteRenderBounds": null,
+        "effects": [],
+        "type": "INSTANCE",
+        "componentId": "9:1",
+        "clipsContent": false,
+        "fills": [],
+        "strokes": [],
+        "overrides": [],
+        "children": [],
+        "componentProperties": {
+         "Label#9:2": {
+          "type": "TEXT",
+          "value": "Buy"
+         },
+         "Variant": {
+          "type": "VARIANT",
+          "value": "primary"
+         }
+        }
+       }
+      ],
+      "cornerRadius": 12,
+      "paddingTop": 16,
+      "paddingRight": 16,
+      "paddingBottom": 16,
+      "paddingLeft": 16
+     },
+     {
+      "id": "1:21",
+      "name": "li",
+      "scrollBehavior": "SCROLLS",
+      "blendMode": "PASS_THROUGH",
+      "absoluteBoundingBox": {
+       "x": 0,
+       "y": 0,
+       "width": 100,
+       "height": 20
+      },
+      "absoluteRenderBounds": null,
+      "effects": [],
+      "type": "FRAME",
+      "clipsContent": false,
+      "fills": [
+       {
+        "type": "SOLID",
+        "blendMode": "NORMAL",
+        "color": {
+         "r": 1,
+         "g": 1,
+         "b": 1,
+         "a": 1
+        }
+       }
+      ],
+      "strokes": [],
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 12,
+      "children": [
+       {
+        "id": "1:16",
+        "name": "{photo}",
+        "scrollBehavior": "SCROLLS",
+        "blendMode": "PASS_THROUGH",
+        "absoluteBoundingBox": {
+         "x": 0,
+         "y": 0,
+         "width": 200,
+         "height": 120
+        },
+        "absoluteRenderBounds": null,
+        "effects": [],
+        "type": "RECTANGLE",
+        "strokes": [],
+        "cornerRadius": 8,
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED",
+        "fills": [
+         {
+          "type": "IMAGE",
+          "blendMode": "NORMAL",
+          "scaleMode": "FILL",
+          "imageRef": "sample-ref"
+         }
+        ]
+       },
+       {
+        "id": "1:17",
+        "name": "h2 {name}",
+        "scrollBehavior": "SCROLLS",
+        "blendMode": "PASS_THROUGH",
+        "absoluteBoundingBox": {
+         "x": 0,
+         "y": 0,
+         "width": 100,
+         "height": 20
+        },
+        "absoluteRenderBounds": null,
+        "effects": [],
+        "type": "TEXT",
+        "characters": "Sample C",
+        "fills": [
+         {
+          "type": "SOLID",
+          "blendMode": "NORMAL",
+          "color": {
+           "r": 0.1,
+           "g": 0.1,
+           "b": 0.15,
+           "a": 1
+          }
+         }
+        ],
+        "strokes": [],
+        "style": {
+         "fontFamily": "Inter",
+         "fontSize": 18,
+         "fontWeight": 600,
+         "lineHeightPx": 25.2
+        },
+        "characterStyleOverrides": [],
+        "styleOverrideTable": {},
+        "lineTypes": [
+         "NONE"
+        ],
+        "lineIndentations": [
+         0
+        ]
+       },
+       {
+        "id": "1:18",
+        "name": "{price}",
+        "scrollBehavior": "SCROLLS",
+        "blendMode": "PASS_THROUGH",
+        "absoluteBoundingBox": {
+         "x": 0,
+         "y": 0,
+         "width": 100,
+         "height": 20
+        },
+        "absoluteRenderBounds": null,
+        "effects": [],
+        "type": "TEXT",
+        "characters": "$49",
+        "fills": [
+         {
+          "type": "SOLID",
+          "blendMode": "NORMAL",
+          "color": {
+           "r": 0.1,
+           "g": 0.1,
+           "b": 0.15,
+           "a": 1
+          }
+         }
+        ],
+        "strokes": [],
+        "style": {
+         "fontFamily": "Inter",
+         "fontSize": 16,
+         "fontWeight": 400,
+         "lineHeightPx": 22.4
+        },
+        "characterStyleOverrides": [],
+        "styleOverrideTable": {},
+        "lineTypes": [
+         "NONE"
+        ],
+        "lineIndentations": [
+         0
+        ]
+       },
+       {
+        "id": "1:19",
+        "name": "{badge}",
+        "scrollBehavior": "SCROLLS",
+        "blendMode": "PASS_THROUGH",
+        "absoluteBoundingBox": {
+         "x": 0,
+         "y": 0,
+         "width": 100,
+         "height": 20
+        },
+        "absoluteRenderBounds": null,
+        "effects": [],
+        "type": "TEXT",
+        "characters": "New",
+        "fills": [
+         {
+          "type": "SOLID",
+          "blendMode": "NORMAL",
+          "color": {
+           "r": 0.1,
+           "g": 0.1,
+           "b": 0.15,
+           "a": 1
+          }
+         }
+        ],
+        "strokes": [],
+        "style": {
+         "fontFamily": "Inter",
+         "fontSize": 16,
+         "fontWeight": 400,
+         "lineHeightPx": 22.4
+        },
+        "characterStyleOverrides": [],
+        "styleOverrideTable": {},
+        "lineTypes": [
+         "NONE"
+        ],
+        "lineIndentations": [
+         0
+        ]
+       },
+       {
+        "id": "1:20",
+        "name": "{buy}",
+        "scrollBehavior": "SCROLLS",
+        "blendMode": "PASS_THROUGH",
+        "absoluteBoundingBox": {
+         "x": 0,
+         "y": 0,
+         "width": 100,
+         "height": 20
+        },
+        "absoluteRenderBounds": null,
+        "effects": [],
+        "type": "INSTANCE",
+        "componentId": "9:1",
+        "clipsContent": false,
+        "fills": [],
+        "strokes": [],
+        "overrides": [],
+        "children": [],
+        "componentProperties": {
+         "Label#9:2": {
+          "type": "TEXT",
+          "value": "Buy"
+         },
+         "Variant": {
+          "type": "VARIANT",
+          "value": "primary"
+         }
+        }
+       }
+      ],
+      "cornerRadius": 12,
+      "paddingTop": 16,
+      "paddingRight": 16,
+      "paddingBottom": 16,
+      "paddingLeft": 16
+     }
+    ],
+    "layoutWrap": "WRAP"
+   },
+   {
+    "id": "1:26",
+    "name": "ul {faq}",
+    "scrollBehavior": "SCROLLS",
+    "blendMode": "PASS_THROUGH",
+    "absoluteBoundingBox": {
+     "x": 0,
+     "y": 0,
+     "width": 100,
+     "height": 20
+    },
+    "absoluteRenderBounds": null,
+    "effects": [],
+    "type": "FRAME",
+    "clipsContent": false,
+    "fills": [],
+    "strokes": [],
+    "layoutMode": "VERTICAL",
+    "itemSpacing": 12,
+    "children": [
+     {
+      "id": "1:25",
+      "name": "li",
+      "scrollBehavior": "SCROLLS",
+      "blendMode": "PASS_THROUGH",
+      "absoluteBoundingBox": {
+       "x": 0,
+       "y": 0,
+       "width": 100,
+       "height": 20
+      },
+      "absoluteRenderBounds": null,
+      "effects": [],
+      "type": "FRAME",
+      "clipsContent": false,
+      "fills": [],
+      "strokes": [],
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 12,
+      "children": [
+       {
+        "id": "1:23",
+        "name": "{q}",
+        "scrollBehavior": "SCROLLS",
+        "blendMode": "PASS_THROUGH",
+        "absoluteBoundingBox": {
+         "x": 0,
+         "y": 0,
+         "width": 100,
+         "height": 20
+        },
+        "absoluteRenderBounds": null,
+        "effects": [],
+        "type": "TEXT",
+        "characters": "Question?",
+        "fills": [
+         {
+          "type": "SOLID",
+          "blendMode": "NORMAL",
+          "color": {
+           "r": 0.1,
+           "g": 0.1,
+           "b": 0.15,
+           "a": 1
+          }
+         }
+        ],
+        "strokes": [],
+        "style": {
+         "fontFamily": "Inter",
+         "fontSize": 16,
+         "fontWeight": 600,
+         "lineHeightPx": 22.4
+        },
+        "characterStyleOverrides": [],
+        "styleOverrideTable": {},
+        "lineTypes": [
+         "NONE"
+        ],
+        "lineIndentations": [
+         0
+        ]
+       },
+       {
+        "id": "1:24",
+        "name": "{a}",
+        "scrollBehavior": "SCROLLS",
+        "blendMode": "PASS_THROUGH",
+        "absoluteBoundingBox": {
+         "x": 0,
+         "y": 0,
+         "width": 100,
+         "height": 20
+        },
+        "absoluteRenderBounds": null,
+        "effects": [],
+        "type": "TEXT",
+        "characters": "Answer.",
+        "fills": [
+         {
+          "type": "SOLID",
+          "blendMode": "NORMAL",
+          "color": {
+           "r": 0.1,
+           "g": 0.1,
+           "b": 0.15,
+           "a": 1
+          }
+         }
+        ],
+        "strokes": [],
+        "style": {
+         "fontFamily": "Inter",
+         "fontSize": 16,
+         "fontWeight": 400,
+         "lineHeightPx": 22.4
+        },
+        "characterStyleOverrides": [],
+        "styleOverrideTable": {},
+        "lineTypes": [
+         "NONE"
+        ],
+        "lineIndentations": [
+         0
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "1:27",
+    "name": "static note",
+    "scrollBehavior": "SCROLLS",
+    "blendMode": "PASS_THROUGH",
+    "absoluteBoundingBox": {
+     "x": 0,
+     "y": 0,
+     "width": 100,
+     "height": 20
+    },
+    "absoluteRenderBounds": null,
+    "effects": [],
+    "type": "TEXT",
+    "characters": "Prices include tax",
+    "fills": [
+     {
+      "type": "SOLID",
+      "blendMode": "NORMAL",
+      "color": {
+       "r": 0.1,
+       "g": 0.1,
+       "b": 0.15,
+       "a": 1
+      }
+     }
+    ],
+    "strokes": [],
+    "style": {
+     "fontFamily": "Inter",
+     "fontSize": 16,
+     "fontWeight": 400,
+     "lineHeightPx": 22.4
+    },
+    "characterStyleOverrides": [],
+    "styleOverrideTable": {},
+    "lineTypes": [
+     "NONE"
+    ],
+    "lineIndentations": [
+     0
+    ]
+   },
+   {
+    "id": "1:28",
+    "name": "{slot}",
+    "scrollBehavior": "SCROLLS",
+    "blendMode": "PASS_THROUGH",
+    "absoluteBoundingBox": {
+     "x": 0,
+     "y": 0,
+     "width": 100,
+     "height": 20
+    },
+    "absoluteRenderBounds": null,
+    "effects": [],
+    "type": "FRAME",
+    "clipsContent": false,
+    "fills": [],
+    "strokes": [],
+    "layoutMode": "VERTICAL",
+    "itemSpacing": 12,
+    "children": []
+   }
+  ]
+ }
+}
