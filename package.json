@@ -1,0 +1,42 @@
+{
+  "name": "msp",
+  "version": "1.0.0",
+  "description": "Renders Figma-exported JSON templates as React components",
+  "type": "module",
+  "exports": {
+    ".": {
+      "react-server": "./dist/server.js",
+      "default": "./dist/client.js"
+    },
+    "./core": "./dist/core.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "check": "tsc -p tsconfig.json",
+    "test": "node --test \"test/*.test.ts\"",
+    "demo": "npm run build && node demo/cdn.ts next dev demo",
+    "demo:build": "npm run build && node demo/cdn.ts next build demo",
+    "demo:start": "node demo/cdn.ts next start demo"
+  },
+  "keywords": [],
+  "dependencies": {
+    "@figma/rest-api-spec": "^0.47.0"
+  },
+  "peerDependencies": {
+    "react": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/jsdom": "^30.0.0",
+    "@types/node": "^24.19.5",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "jsdom": "^31.2.0",
+    "next": "^16.5.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "typescript": "^6.0.3"
+  }
+}
